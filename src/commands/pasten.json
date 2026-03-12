@@ -1,0 +1,12 @@
+{
+    "PASTEN": {
+        "summary": "Pasten",
+        "complexity": "O(1)",
+        "group": "generic",
+        "since": "1.0.0",
+        "arity": 1,
+        "function": "pasten",
+        "command_flags": [],
+        "arguments": []
+    }
+}
