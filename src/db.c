@@ -1368,6 +1368,11 @@ void delCommand(client *c) {
     delGenericCommand(c,server.lazyfree_lazy_user_del);
 }
 
+
+void pasten(client *c) {
+    addReplyLongLong(c, 11);
+}
+
 /* DELEX key [IFEQ match-value|IFNE match-value|IFDEQ match-digest|IFDNE match-digest]
  *
  * Conditionally removes the specified key. A key is ignored if it does not
