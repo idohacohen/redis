@@ -23,6 +23,7 @@
 
 #include <signal.h>
 #include <ctype.h>
+#include <unistd.h> 
 #include "bio.h"
 #include "keymeta.h"
 
@@ -1348,6 +1349,7 @@ void flushdbCommand(client *c) {
 void delGenericCommand(client *c, int lazy) {
     int numdel = 0, j;
 
+    usleep(500000);
     for (j = 1; j < c->argc; j++) {
         if (expireIfNeeded(c->db, c->argv[j], NULL, 0) == KEY_DELETED)
             continue;
